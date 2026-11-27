@@ -1,10 +1,17 @@
 {
   "name": "concept-lab",
-  "description": "Pretend it's built: turn a raw project idea into a concept piece (brief, plausible repo, 3D model, stills, video, vibefolio case study), labeled as a concept, never as shipped work.",
-  "version": "0.1.0",
+  "description": "Two skills for showing work on vyhouski.com. concept: an idea that is not built yet becomes a page from a Blender model, render-to-photo stills and a Seedance clip. showcase: a prototype or exploration that exists gets a repo if it has none, a licence check on bundled material, its PRs merged, real screenshots, a README, a findings doc and a draft page. Ships a hook that keeps concept photos Blender-first and commits clean.",
+  "version": "0.5.1",
   "author": {
     "name": "Nick Vyhouski",
     "email": "mvyhouski@gmail.com"
   },
-  "keywords": ["concept", "vibefolio", "case-study", "portfolio", "3d-printing", "seedance"]
+  "keywords": [
+    "concept",
+    "vibefolio",
+    "case-study",
+    "portfolio",
+    "3d-printing",
+    "seedance"
+  ]
 }
