@@ -110,3 +110,7 @@ claude plugin marketplace update concept-lab-marketplace && claude plugin update
 ```
 
 Restart Claude Code to load the new version.
+
+| Slug | Idea | Status |
+|---|---|---|
+| `third-person-vr` | A camera on a backpack pole streamed to a Quest 3: see yourself from behind, like in a game | Page PR open (draft); repo private |
